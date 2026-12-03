@@ -254,6 +254,8 @@ const RAW = [
   {d:"2026-11-28",dist:17.1,mt:5696,type:"Race",re:169,name:"Ottawa - W5 Sat Long Run - 19km Hilly Lon"},
   {d:"2026-11-30",dist:5.51,mt:2076,type:"Race",re:62,name:"W6 Mon Easy Run - 5.5km Easy Run"},
   {d:"2026-12-01",dist:10.03,mt:3340,type:"Run",re:47,name:"W6 Tue Intervals - 500m Madness"},
+  {d:"2026-12-02",dist:0.0,mt:2402,type:"HIIT",re:47,name:"HIIT"},
+  {d:"2026-12-03",dist:10.02,mt:3402,type:"Run",re:48,name:"W6 Thu Easy Run #2 - 11km Easy R"},
 ];
 
 const RACES = [
@@ -281,7 +283,7 @@ function buildPMC() {
   let ctl = 42, atl = 40;
   const kCTL = 2 / 43, kATL = 2 / 8;
   const start = new Date("2026-01-01");
-  const end = new Date("2026-12-02");
+  const end = new Date("2026-12-03");
   for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
     const ds = d.toISOString().split("T")[0];
     const dailyTSS = byDate[ds] || 0;
