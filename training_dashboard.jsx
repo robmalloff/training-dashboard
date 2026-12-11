@@ -260,6 +260,7 @@ const RAW = [
   {d:"2026-12-06",dist:0.0,mt:2265,type:"HIIT",re:44,name:"Ice Hockey"},
   {d:"2026-12-08",dist:8.11,mt:2603,type:"Run",re:43,name:"W7 Tue Tempo - Rolling 500s (8km"},
   {d:"2026-12-09",dist:0.0,mt:2708,type:"HIIT",re:53,name:"HIIT"},
+  {d:"2026-12-10",dist:9.44,mt:3275,type:"Run",re:46,name:"W7 Thu Intervals - 600m Madness"},
 ];
 
 const RACES = [
@@ -287,7 +288,7 @@ function buildPMC() {
   let ctl = 42, atl = 40;
   const kCTL = 2 / 43, kATL = 2 / 8;
   const start = new Date("2026-01-01");
-  const end = new Date("2026-12-10");
+  const end = new Date("2026-12-11");
   for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
     const ds = d.toISOString().split("T")[0];
     const dailyTSS = byDate[ds] || 0;
